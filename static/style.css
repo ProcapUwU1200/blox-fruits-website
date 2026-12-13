@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Russo+One&display=swap');
+
+body {
+    background: linear-gradient(90deg, #161DAC 0%, #990AA8 100%);
+    font-family: Impact;
+}
+
+.navbar .navbar-nav .nav-item .nav-link {
+    color: white;
+}
+
+.navbar .navbar-nav .nav-item .nav-link.active {
+    color: red;
+}
+
+.navbar-brand img {
+    width: 40px;
+}
+
+.navbar-toggler {
+    background-color: red;
+    color: black;
+}
+
+.nav-right,
+.card {
+    color: grey;
+    background: linear-gradient(270deg, #161DAC 0%, #990AA8 100%);
+
+}
+
+.card-body a {
+    text-decoration: none;
+    color: black;
+}
+
+.slide-text,
+.footer-text {
+    color: grey;
+    margin: auto auto;
+}
+
+footer {
+    background: linear-gradient(270deg, #161DAC 0%, #990AA8 100%);
+
+}
+
+.icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+p {
+    color: grey;
+}
+
+.phone-anime {
+    animation: myAnime 2s ease 0s infinite normal forwards;
+}
+
+.col {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 10px;
+    
+}
+
+.color {
+    color: whitesmoke;
+
+}
+
+@keyframes myAnime {
+
+    0%,
+    100% {
+        transform: translateX(0%);
+        transform-origin: 50% 50%;
+    }
+
+    15% {
+        transform: translateX(-30px) rotate(-6deg);
+    }
+
+    30% {
+        transform: translateX(15px) rotate(6deg);
+    }
+
+    45% {
+        transform: translateX(-15px) rotate(-3.6deg);
+    }
+
+    60% {
+        transform: translateX(9px) rotate(2.5deg);
+    }
+
+    75% {
+        transform: translateX(-6px) rotate(-1.2deg);
+    }
+}
+
+
+
+@media(max-width: 750px) {
+    .carousel-indicators {
+        display: none;
+    }
+}
